@@ -1,8 +1,7 @@
 <script setup>
-import HelloWorld from './components/HelloWorld.vue';
+import SudokuInterface from './components/SudokuInterface.vue';
 </script>
 
 <template>
-  <p>I do believe we have a winner!</p>
-  <HelloWorld />
+  <SudokuInterface />
 </template>
